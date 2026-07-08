@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# IverCare — Demo comercial
 
-## Getting Started
+**Funcionário Virtual para clínicas** · módulo *Retorno Inteligente*.
+Demonstração com dados fictícios da Estética Daiana Maia Ressutti — o envio
+de WhatsApp é **simulado** (a versão completa usa a WhatsApp Cloud API oficial).
 
-First, run the development server:
+Um produto **IverCode**.
+
+## Rodar localmente
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra http://localhost:3000 — o login aceita qualquer credencial (já vem
+preenchido).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## O que mostrar na apresentação
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Login → Dashboard** — faturamento recuperado, pacientes aguardando
+   retorno, gráfico de evolução.
+2. **Executar rotina** (botão no topo) — o IverCare envia as mensagens do
+   dia ao vivo, as pacientes respondem e o dashboard atualiza sozinho.
+3. **Mensagens** — as conversas de WhatsApp; dá pra simular resposta e
+   confirmar agendamento.
+4. **Procedimentos → Registrar** — mostre que registrar leva 15 segundos e
+   os retornos são agendados automaticamente.
+5. **Retornos & regras** — tudo configurável por procedimento, nada fixo.
 
-## Learn More
+Os retornos "de hoje" vencem sempre no dia em que a demo é aberta — funciona
+em qualquer data. Pra reapresentar, use **Reiniciar demo** (barra lateral) ou
+recarregue a página (F5).
 
-To learn more about Next.js, take a look at the following resources:
+## Publicar na Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Crie um repositório no GitHub e envie o código:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   ```bash
+   git remote add origin https://github.com/SEU-USUARIO/ivercare-demo.git
+   git push -u origin main
+   ```
 
-## Deploy on Vercel
+2. Em [vercel.com/new](https://vercel.com/new), importe o repositório
+   `ivercare-demo` e clique em **Deploy** — sem variável de ambiente, sem
+   configuração extra.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js 16 · React 19 · Tailwind CSS 4 · shadcn/ui · Recharts.
+Todo o estado vive no navegador (sem backend) — este projeto é a
+especificação visual do produto real.
