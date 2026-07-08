@@ -78,7 +78,7 @@ export default function ConfiguracoesPage() {
           </CardHeader>
           <CardContent className="space-y-2 text-sm text-muted-foreground">
             <p>· Pacientes só recebem mensagens com consentimento registrado no cadastro.</p>
-            <p>· Toda mensagem inclui opção de descadastro — quem responde “SAIR” não recebe mais contato.</p>
+            <p>· Toda mensagem inclui opção de descadastro: quem responde “SAIR” não recebe mais contato.</p>
             <p>· Os dados pertencem à clínica e podem ser exportados ou excluídos a qualquer momento.</p>
           </CardContent>
         </Card>

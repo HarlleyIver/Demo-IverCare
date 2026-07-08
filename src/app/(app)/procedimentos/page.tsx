@@ -75,7 +75,7 @@ export default function ProcedimentosPage() {
     <div>
       <PageHeader
         title="Procedimentos"
-        description="Registre o procedimento — o IverCare agenda os retornos sozinho."
+        description="Registre o procedimento e o IverCare agenda os retornos sozinho."
       >
         <Button onClick={() => setAberto(true)} className="font-semibold">
           <Plus className="size-4" /> Registrar procedimento

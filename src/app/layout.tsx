@@ -9,7 +9,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "IverCare — Funcionário Virtual para clínicas",
+  title: "IverCare | Funcionário Virtual para clínicas",
   description:
     "O funcionário virtual que recupera o faturamento da sua clínica com retornos inteligentes.",
 };

@@ -42,7 +42,7 @@ export default function RegrasPage() {
     <div>
       <PageHeader
         title="Retornos & regras"
-        description="Cada procedimento tem suas próprias regras de retorno — totalmente configuráveis, nada fixo no sistema."
+        description="Cada procedimento tem suas próprias regras de retorno. Você configura os dias, as mensagens e a quantidade."
       />
 
       <div className="grid gap-4 xl:grid-cols-2">

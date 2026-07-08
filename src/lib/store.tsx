@@ -229,7 +229,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
       .sort((a, b) => a.dueDate.localeCompare(b.dueDate));
 
     if (due.length === 0) {
-      toast.info("Nenhum retorno pendente para hoje — tudo em dia! ✅");
+      toast.info("Nenhum retorno pendente para hoje. Tudo em dia! ✅");
       return;
     }
 
@@ -256,7 +256,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
             dispatch({ type: "CONVERT", id: r.id });
             const type = s.types.find((t) => t.id === r.typeId)!;
             toast.success(`Paciente recuperada: ${firstName(patient.nome)} · +${brl(type.preco)}`, {
-              description: `${type.nome} — respondeu e quer agendar`,
+              description: `${type.nome}: respondeu e quer agendar`,
             });
           });
         } else {
@@ -305,7 +305,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
       timeouts.current.forEach(clearTimeout);
       timeouts.current = [];
       dispatch({ type: "INIT", state: buildSeed(new Date()) });
-      toast.info("Demo reiniciada — dados restaurados");
+      toast.info("Demo reiniciada, dados restaurados");
     },
   };
 

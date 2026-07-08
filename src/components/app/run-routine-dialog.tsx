@@ -73,7 +73,7 @@ export function RunRoutineDialog() {
             </DialogTitle>
             <DialogDescription>
               O IverCare verifica quem precisa de contato hoje e envia as mensagens
-              automaticamente — todos os dias, sem depender de ninguém lembrar.
+              automaticamente, todos os dias, sem depender de ninguém lembrar.
             </DialogDescription>
           </DialogHeader>
 

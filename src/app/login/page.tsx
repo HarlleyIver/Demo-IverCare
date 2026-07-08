@@ -45,7 +45,7 @@ export default function LoginPage() {
           </h1>
           <p className="mt-4 text-white/80">
             O IverCare acompanha cada procedimento da sua clínica e chama cada
-            paciente de volta na hora certa — todos os dias, sem falhar.
+            paciente de volta na hora certa, todos os dias, sem falhar.
           </p>
           <ul className="mt-8 space-y-3">
             {bullets.map((b) => (

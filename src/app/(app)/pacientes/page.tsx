@@ -69,7 +69,7 @@ export default function PacientesPage() {
     <div>
       <PageHeader
         title="Pacientes"
-        description={`${state.patients.length} pacientes na base — cada uma com seus retornos acompanhados automaticamente.`}
+        description={`${state.patients.length} pacientes na base, cada uma com seus retornos acompanhados automaticamente.`}
       >
         <Button onClick={() => setNovaAberta(true)} className="font-semibold">
           <Plus className="size-4" /> Nova paciente
@@ -217,7 +217,7 @@ export default function PacientesPage() {
           <DialogHeader>
             <DialogTitle className="font-extrabold">Nova paciente</DialogTitle>
             <DialogDescription>
-              Cadastro rápido — leva menos de 15 segundos.
+              Cadastro rápido, leva menos de 15 segundos.
             </DialogDescription>
           </DialogHeader>
           <form onSubmit={criarPaciente} className="space-y-4">

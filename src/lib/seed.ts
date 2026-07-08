@@ -48,11 +48,11 @@ function buildTypes(): ProcedureType[] {
   return [
     t("limpeza-pele", "Limpeza de pele", 180, [
       [30, "Acompanhamento", "Oi {{nome}}! Aqui é da {{clinica}} 😊 Como está sua pele depois da limpeza? Se precisar de qualquer orientação, estou por aqui!"],
-      [90, "Nova sessão", "Oi {{nome}}, tudo bem? Já faz 3 meses da sua última limpeza de pele — o momento ideal pra manter o cuidado em dia. Quer agendar uma nova sessão? 💆‍♀️"],
+      [90, "Nova sessão", "Oi {{nome}}, tudo bem? Já faz 3 meses da sua última limpeza de pele. Que tal agendar uma nova sessão pra manter o cuidado em dia? 💆‍♀️"],
     ]),
     t("botox", "Toxina botulínica (Botox)", 1100, [
       [15, "Avaliação de retoque", "Oi {{nome}}! Faz 15 dias da sua aplicação de botox 💕 Como está o resultado? Quer agendar uma avaliação de retoque sem custo?"],
-      [120, "Nova aplicação", "Oi {{nome}}, tudo bem? Já se passaram 4 meses da sua aplicação de botox — é o momento certo pra manter o resultado bonito e natural. Vamos agendar sua nova sessão? ✨"],
+      [120, "Nova aplicação", "Oi {{nome}}, tudo bem? Já se passaram 4 meses da sua aplicação de botox, o momento certo pra manter o resultado bonito e natural. Vamos agendar sua nova sessão? ✨"],
     ]),
     t("preenchimento", "Preenchimento labial", 1400, [
       [15, "Acompanhamento", "Oi {{nome}}! Como estão os lábios depois do preenchimento? 💋 Qualquer dúvida me chama, tá?"],
@@ -61,21 +61,21 @@ function buildTypes(): ProcedureType[] {
     t("harmonizacao", "Harmonização facial", 2800, [
       [15, "Avaliação de resultado", "Oi {{nome}}! Faz 15 dias da sua harmonização ✨ Como você está se sentindo com o resultado? Quer agendar uma avaliação?"],
       [120, "Acompanhamento", "Oi {{nome}}, tudo bem? Passando pra saber como está o resultado da sua harmonização. Quer agendar uma avaliação de acompanhamento?"],
-      [180, "Manutenção", "Oi {{nome}}! Já faz 6 meses da sua harmonização facial — hora de avaliar a manutenção pra manter tudo em dia 😍 Vamos agendar?"],
+      [180, "Manutenção", "Oi {{nome}}! Já faz 6 meses da sua harmonização facial. Vamos agendar a avaliação de manutenção pra manter tudo em dia? 😍"],
     ]),
     t("bioestimulador", "Bioestimulador de colágeno", 1900, [
       [30, "Acompanhamento", "Oi {{nome}}! Como está a pele um mês depois do bioestimulador? Os resultados vão ficando cada vez melhores 😊"],
       [90, "Nova sessão", "Oi {{nome}}, tudo bem? Chegou a hora da sua próxima sessão de bioestimulador pra potencializar o resultado. Quer agendar? ✨"],
     ]),
     t("microagulhamento", "Microagulhamento", 320, [
-      [30, "Próxima sessão", "Oi {{nome}}! Já faz 1 mês do seu microagulhamento — hora da próxima sessão do protocolo. Quer agendar? 😊", true],
+      [30, "Próxima sessão", "Oi {{nome}}! Já faz 1 mês do seu microagulhamento e a próxima sessão do protocolo já pode ser marcada. Quer agendar? 😊", true],
     ]),
     t("peeling", "Peeling químico", 260, [
       [21, "Próxima sessão", "Oi {{nome}}! Sua pele já está pronta pra próxima sessão de peeling. Vamos agendar? ✨"],
       [180, "Revisão", "Oi {{nome}}, tudo bem? Faz 6 meses do seu protocolo de peeling. Que tal uma avaliação pra manter a pele renovada?"],
     ]),
     t("criolipolise", "Criolipólise", 600, [
-      [45, "Avaliação de resultado", "Oi {{nome}}! Já se passaram 45 dias da sua criolipólise — é agora que o resultado aparece 🙌 Vamos agendar sua avaliação?"],
+      [45, "Avaliação de resultado", "Oi {{nome}}! Já se passaram 45 dias da sua criolipólise, que é quando o resultado aparece 🙌 Vamos agendar sua avaliação?"],
     ]),
     t("laser", "Depilação a laser", 220, [
       [30, "Próxima sessão", "Oi {{nome}}! Sua próxima sessão de depilação a laser já pode ser agendada. Vamos manter o protocolo em dia? 😊", true],

@@ -44,7 +44,7 @@ export default function AgendaPage() {
     <div>
       <PageHeader
         title="Agenda de retornos"
-        description="Tudo que o IverCare está acompanhando — quem contatar, quando e o que aconteceu."
+        description="Tudo que o IverCare está acompanhando: quem contatar, quando e o que aconteceu."
       />
 
       <div className="space-y-6">
